@@ -1,0 +1,152 @@
+{
+    "Day 1": [
+        {
+            "task": "Introduction to ML basics",
+            "status": "completed"
+        },
+        {
+            "task": "Setting up ML environment",
+            "status": "completed"
+        }
+    ],
+    "Day 2": [
+        {
+            "task": "Linear Regression basics",
+            "status": "completed"
+        },
+        {
+            "task": "Simple Linear Regression implementation",
+            "status": "completed"
+        }
+    ],
+    "Day 3": [
+        {
+            "task": "Multiple Linear Regression",
+            "status": "completed"
+        },
+        {
+            "task": "Polynomial Regression",
+            "status": "completed"
+        }
+    ],
+    "Day 4": [
+        {
+            "task": "Ridge and Lasso Regression",
+            "status": "pending"
+        },
+        {
+            "task": "Elastic Net Regression",
+            "status": "pending"
+        }
+    ],
+    "Day 5": [
+        {
+            "task": "Logistic Regression basics",
+            "status": "pending"
+        },
+        {
+            "task": "Logistic Regression implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 6": [
+        {
+            "task": "Decision Trees basics",
+            "status": "pending"
+        },
+        {
+            "task": "Decision Trees implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 7": [
+        {
+            "task": "Random Forest basics",
+            "status": "pending"
+        },
+        {
+            "task": "Random Forest implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 8": [
+        {
+            "task": "Support Vector Machines basics",
+            "status": "pending"
+        },
+        {
+            "task": "SVM implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 9": [
+        {
+            "task": "K-Nearest Neighbors basics",
+            "status": "pending"
+        },
+        {
+            "task": "KNN implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 10": [
+        {
+            "task": "K-Means Clustering basics",
+            "status": "pending"
+        },
+        {
+            "task": "K-Means implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 11": [
+        {
+            "task": "Hierarchical Clustering basics",
+            "status": "pending"
+        },
+        {
+            "task": "Hierarchical Clustering implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 12": [
+        {
+            "task": "Principal Component Analysis basics",
+            "status": "pending"
+        },
+        {
+            "task": "PCA implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 13": [
+        {
+            "task": "Neural Networks basics",
+            "status": "pending"
+        },
+        {
+            "task": "Simple Neural Network implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 14": [
+        {
+            "task": "Deep Learning basics",
+            "status": "pending"
+        },
+        {
+            "task": "Deep Neural Network implementation",
+            "status": "pending"
+        }
+    ],
+    "Day 15": [
+        {
+            "task": "Project implementation using learned ML concepts",
+            "status": "pending"
+        },
+        {
+            "task": "Final project review and evaluation",
+            "status": "pending"
+        }
+    ]
+}
